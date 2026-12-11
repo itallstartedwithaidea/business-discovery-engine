@@ -6,7 +6,7 @@ Complete setup from zero to running discovery in under 10 minutes.
 
 ## Prerequisites
 
-- **Node.js 18+** — [Download](https://nodejs.org/)
+- **Node.js 22.12+** — [Download](https://nodejs.org/)
 - **Google Cloud account** — Free tier works
 - **A Google Sheet** — Where results land
 

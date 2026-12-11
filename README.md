@@ -4,7 +4,7 @@
 
 Round-robin discovery across 5 states, 65 categories, and 4 sources — with inline enrichment that pushes data to your Google Sheet in real-time.
 
-![Node.js](https://img.shields.io/badge/Node.js-18+-green) ![License](https://img.shields.io/badge/License-MIT-blue) ![Categories](https://img.shields.io/badge/Categories-65-orange) ![Sources](https://img.shields.io/badge/Sources-4-purple)
+![Node.js](https://img.shields.io/badge/Node.js-22.12+-green) ![License](https://img.shields.io/badge/License-MIT-blue) ![Categories](https://img.shields.io/badge/Categories-65-orange) ![Sources](https://img.shields.io/badge/Sources-4-purple)
 
 ---
 
